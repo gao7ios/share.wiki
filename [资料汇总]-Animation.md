@@ -12,6 +12,9 @@ http://studentdeng.github.io/blog/2014/06/24/core-animation/
 #####开源动画
 https://github.com/Animatious/awesome-animation
 
+https://github.com/facebook/pop
+
+
 #####Recreating Skype's Action Sheet Animation
     重制Skype应用中Action Sheet的动画效果
 http://holko.pl/2014/06/26/recreating-skypes-action-sheet-animation/
